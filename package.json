@@ -1,0 +1,6 @@
+{"name":"rentease","private":true,
+"scripts":{"setup":"npm install && npm install --prefix server && npm install --prefix client && npm run seed --prefix server",
+"build":"npm run build --prefix client","start":"npm start --prefix server",
+"atlas":"node server/atlas.js",
+"dev":"concurrently -k \"npm start --prefix server\" \"npm run dev --prefix client\""},
+"devDependencies":{"concurrently":"^9.0.0"}}
