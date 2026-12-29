@@ -3,7 +3,7 @@ services:
     image: mongo:7
     volumes: [data:/data/db]
   app:
-    build: .
+    build: { context: ., dockerfile: Dockerfile.local }
     ports: ["5050:5050"]
     environment:
       MONGO_URI: mongodb://db:27017/rentease
